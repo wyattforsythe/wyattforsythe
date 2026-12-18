@@ -5,8 +5,29 @@
 ## 🛠 Projects
 
 - **[Corvix Linux “Nightwing”](https://github.com/wyattforsythe/corvix-linux)**: a security-focused Linux distribution built on Kali, with its own desktop design, a tool browser for ~560 security tools (Arsenal), a built-in VPN with Tor “Ghost mode” (Shield) and webcam gesture control.
-- **Gesture OS / Corvix Air**: control your computer with hand gestures through a webcam, using MediaPipe hand tracking: air mouse, pinch-to-click, swipes, scroll and more.
+- **Gesture OS / Corvix Air**: control your computer with hand gestures through a webcam ([see below](#-gesture-os)).
 - **Frontline**: an original 5v5 tactical military shooter I designed and built ([see below](#-frontline)).
+
+## ✋ Gesture OS
+
+Control your computer with your hands and a regular webcam, no special hardware needed. Built in **Python** with **MediaPipe** hand tracking, with a neon HUD that shows the tracked hand and the current gesture. It ships in Corvix Linux as **Corvix Air** (`Super+G`).
+
+<img src="assets/gesture-os-hud.png" alt="Gesture OS HUD tracking a hand in air-mouse mode" width="480">
+
+| Gesture | Action |
+|---|---|
+| ☝ point | air mouse: the cursor follows your fingertip |
+| 🤏 pinch | click; hold the pinch to drag |
+| ✌ peace, moved up or down | scroll |
+| 🖐 palm swipe left/right | switch workspace |
+| 🖐 palm held still | open the app menu |
+| ✊ fist (hold) | show desktop |
+| 👍 / 👎 | volume up / down |
+| 🤟 three fingers (hold) | screenshot |
+| 🤘 horns (hold) | open a terminal |
+| 👌 OK sign (hold) | pause or resume gestures |
+
+Every gesture can be remapped in a JSON config, and touchpad swipes and pinches work too.
 
 ## 🎮 Frontline
 
