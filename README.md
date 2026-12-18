@@ -10,7 +10,7 @@
 
 ## 🎮 Frontline
 
-An original 5v5 tactical shooter. Ranked **Breach 5v5** (plant or defend the charge, one life a round, first to seven), plus Deathmatch 1v1, Free-for-All, Team Deathmatch, Hotzones, Elimination, co-op Zombies and Practice. It has operators, loadouts, a store, career progression with ranks and levels, and parties of up to four.
+An original 5v5 tactical shooter, built in **Unreal Engine**. Ranked **Breach 5v5** (plant or defend the charge, one life a round, first to seven), plus Deathmatch 1v1, Free-for-All, Team Deathmatch, Hotzones, Elimination, co-op Zombies and Practice. It has operators, loadouts, a store, career progression with ranks and levels, and parties of up to four.
 
 [![Frontline trailer: click to watch](assets/frontline-trailer.gif)](assets/frontline-trailer.mp4)
 
@@ -20,7 +20,7 @@ An original 5v5 tactical shooter. Ranked **Breach 5v5** (plant or defend the cha
 
 ## 💻 Skills
 
-Python · Bash · Linux · GTK · MediaPipe / OpenCV · WireGuard / OpenVPN / Tor · QEMU · Git
+Unreal Engine · Python · Bash · Linux · GTK · MediaPipe / OpenCV · WireGuard / OpenVPN / Tor · QEMU · Git
 
 ## 📫 Contact
 
