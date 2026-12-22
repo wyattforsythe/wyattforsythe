@@ -5,8 +5,17 @@
 ## 🛠 Projects
 
 - **[Corvix Linux “Nightwing”](https://github.com/wyattforsythe/corvix-linux)**: a security-focused Linux distribution built on Kali, with its own desktop design, a tool browser for ~560 security tools (Arsenal), a built-in VPN with Tor “Ghost mode” (Shield) and webcam gesture control.
+- **Understory**: my newest game, a survival story game where you're stranded on an alien planet trying to escape ([see below](#-understory)).
 - **Gesture OS / Corvix Air**: control your computer with hand gestures through a webcam ([see below](#-gesture-os)).
 - **Frontline**: an original 5v5 tactical military shooter I designed and built ([see below](#-frontline)).
+
+## 🌲 Understory
+
+My newest game, built in **Unreal Engine**. A first-person survival story game: you're stranded on an alien planet and have to survive long enough to escape. Explore a dense forest with waterfalls and lakes, keep your health, hunger and thirst up, gather and craft gear, and deal with the strange creatures that live there, while radio messages piece together the story.
+
+<img src="assets/understory-finger-monster.jpg" alt="Understory: a tall creature with a hand-shaped head and long arms" width="640">
+
+![Understory: creatures, tools and the forest](assets/understory-collage.jpg)
 
 ## ✋ Gesture OS
 
